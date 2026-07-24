@@ -8,9 +8,9 @@ missing `alt` text, and an approximate word count.
 - **Frontend:** React + Vite (`/frontend`)
 
 **Github URL:**
-**Live app:** _add your deployed URL here after deploying_
-**Live API:** _add your deployed API URL here after deploying_
-**Demo:** _add your Loom link here_
+**Live app:** [https://url-auditor.vercel.app](https://url-auditor.vercel.app/)
+**Live API:** [https://url-auditor-backend.vercel.app/](https://url-auditor-backend.vercel.app/)
+**Demo:** [Demo Video](https://drive.google.com/file/d/156lbsR8-_raAvQ33e9n0lustYvaZvewY/view?usp=sharing)
 
 ---
 
@@ -19,20 +19,35 @@ missing `alt` text, and an approximate word count.
 ```
 audit-tool/
 ├── backend/
-│   ├── server.js            # Express app, routes, error handling
+│   ├── api/
+│   │   └── [...path].js      # Vercel catch-all function entrypoint
+│   ├── server.js             # Express app, routes, error handling
+│   ├── vercel.json           # Vercel function config
+│   ├── package.json
 │   └── src/
-│       ├── audit.js         # fetch + HTML parsing (the audit logic)
-│       ├── validateUrl.js   # URL validation / basic SSRF guard
-│       └── AuditError.js    # typed error used across the API
+│       ├── audit.js          # fetch + HTML parsing (the audit logic)
+│       ├── validateUrl.js    # URL validation / basic SSRF guard
+│       ├── AuditError.js     # typed error used across the API
+│       └── __tests__/        # test files
+│           ├── audit.test.js
+│           ├── fetchWithLimits.test.js
+│           └── validateUrl.test.js
 └── frontend/
-    └── src/
-        ├── App.jsx
-        ├── api.js            # fetch wrapper for the backend
-        └── components/
-            ├── UrlForm.jsx
-            ├── ReportPanel.jsx
-            ├── ErrorPanel.jsx
-            └── StatusDot.jsx
+    ├── index.html
+    ├── vite.config.js
+    ├── public/
+    │   └── favicon.svg
+    ├── src/
+    │   ├── api.js            # fetch wrapper for the backend
+    │   ├── App.jsx
+    │   ├── index.css
+    │   ├── main.jsx
+    │   └── components/
+    │       ├── ErrorPanel.jsx
+    │       ├── ReportPanel.jsx
+    │       ├── StatusDot.jsx
+    │       └── UrlForm.jsx
+    └── package.json
 ```
 
 ## Running locally
