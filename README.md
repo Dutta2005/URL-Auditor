@@ -7,9 +7,12 @@ missing `alt` text, and an approximate word count.
 - **Backend:** Node.js + Express (`/backend`)
 - **Frontend:** React + Vite (`/frontend`)
 
-**Github URL:**
-**Live app:** [https://url-auditor.vercel.app](https://url-auditor.vercel.app/)
-**Live API:** [https://url-auditor-backend.vercel.app/](https://url-auditor-backend.vercel.app/)
+**Github URL:** [https://github.com/Dutta2005/URL-Auditor](https://github.com/Dutta2005/URL-Auditor)
+
+**Live app:** [https://url-auditor.vercel.app](https://url-auditor.vercel.app)
+
+**Live API:** [https://url-auditor-backend.vercel.app/](https://url-auditor-backend.vercel.app)
+
 **Demo:** [Demo Video](https://drive.google.com/file/d/156lbsR8-_raAvQ33e9n0lustYvaZvewY/view?usp=sharing)
 
 ---
