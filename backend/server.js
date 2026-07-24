@@ -70,6 +70,10 @@ app.use((err, _req, res, _next) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`URL audit API listening on port ${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`URL audit API listening on port ${PORT}`);
+  });
+}
+
+module.exports = app;
